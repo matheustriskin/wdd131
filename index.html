@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WDD 131 – Fundamentos da Web Dinâmica - Matheus Santana</title>
+  <meta name="description" content="WDD 131 – Fundamentos da Web Dinâmica - Matheus Santana - página inicial do curso com informações pessoais, links de navegação, conteúdo sobre desenvolvimento web, Brasil, HTML, CSS e JavaScript.">
+  <meta name="author" content="Matheus Santana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/base.css">
+  <script src="scripts/obterdatas.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>WDD 131: Fundamentos da Web Dinâmica <span>Matheus Santana</span></h1>
+
+    <nav>
+      <a href="https://www.linkedin.com/in/matheus-santana-marciel/" target="_blank">LinkedIn</a>
+      <a href="https://byupw.instructure.com/" target="_blank">Canvas</a>
+      <a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=por&id=p7#p7" target="_blank">Escritura</a>
+      <a href="projeto-final/">Projeto Final</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Matheus Santana</h1>
+
+    <div class="cards">
+      <section class="card">
+        <h2>Sobre Mim</h2>
+        <div class="card-content">
+          <img src="imagens/perfil.svg" alt="Ilustração de perfil de Matheus Santana" width="200" height="250">
+          <p>
+            Meu nome é Matheus Santana e estou estudando desenvolvimento web dinâmico.
+            Gosto de aprender como HTML, CSS e JavaScript trabalham juntos para criar
+            páginas organizadas, responsivas e interativas.
+          </p>
+          <p>
+            Nesta página inicial, estou praticando estrutura semântica, navegação,
+            organização de conteúdo em cartões, uso de imagens locais e informações
+            dinâmicas no rodapé com JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Brasil</h2>
+        <div class="card-content">
+          <img src="imagens/brasil.svg" alt="Ilustração representando o Brasil" width="200" height="140">
+          <p>
+            O Brasil é o maior país da América do Sul e possui grande diversidade
+            cultural, natural e regional. É conhecido por suas paisagens, sua música,
+            sua culinária e pela variedade de costumes em diferentes estados.
+          </p>
+          <p>
+            Também é um país com grande presença digital, onde empresas, escolas e
+            profissionais usam a web para compartilhar informações, oferecer serviços
+            e construir novas oportunidades.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="anoatual"></span> Matheus Santana | Brasil</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>
