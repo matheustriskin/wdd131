@@ -1,0 +1,45 @@
+@media only screen and (min-width: 40rem) {
+  header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+
+  #course-title {
+    padding: 1rem;
+    font-size: 1.9rem;
+  }
+
+  #menubutton {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    background-color: transparent;
+  }
+
+  nav a {
+    flex: 1 1 auto;
+    max-width: 140px;
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+
+  .temple-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+
+  figure img {
+    transition: transform 0.25s ease, filter 0.25s ease;
+  }
+
+  figure:hover img {
+    transform: scale(1.04);
+    filter: brightness(1.05);
+  }
+}

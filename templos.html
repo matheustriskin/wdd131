@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Álbum do Templo - Matheus Santana</title>
+  <meta name="description" content="WDD 131 - álbum responsivo de templos com HTML, CSS Grid, menu hambúrguer e JavaScript.">
+  <meta name="author" content="Matheus Santana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/templos.css">
+  <link rel="stylesheet" href="estilos/templos-grandes.css">
+  <script src="scripts/templos.js" defer></script>
+</head>
+<body>
+  <header>
+    <span id="course-title">Álbum do Templo</span>
+    <button id="menubutton" aria-label="Abrir menu de navegação"></button>
+    <nav id="menuitems">
+      <a href="index.html">Página Inicial</a>
+      <a href="#">Antigo</a>
+      <a href="#">Novo</a>
+      <a href="#">Grande</a>
+      <a href="#">Pequeno</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Álbum do Templo</h1>
+    <div class="temple-grid">
+      <figure><img src="imagens/templo-sao-paulo.svg" alt="Templo de São Paulo Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de São Paulo Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-rio.svg" alt="Templo do Rio de Janeiro Brasil" loading="lazy" width="400" height="260"><figcaption>Templo do Rio de Janeiro Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-brasilia.svg" alt="Templo de Brasília Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Brasília Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-curitiba.svg" alt="Templo de Curitiba Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Curitiba Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-recife.svg" alt="Templo de Recife Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Recife Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-manaus.svg" alt="Templo de Manaus Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Manaus Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-fortaleza.svg" alt="Templo de Fortaleza Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Fortaleza Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-porto-alegre.svg" alt="Templo de Porto Alegre Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Porto Alegre Brasil</figcaption></figure>
+      <figure><img src="imagens/templo-salvador.svg" alt="Templo de Salvador Brasil" loading="lazy" width="400" height="260"><figcaption>Templo de Salvador Brasil</figcaption></figure>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; <span id="anoatual"></span> Matheus Santana | Brasil</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>
