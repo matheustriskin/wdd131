@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Composição | Recanto Energético</title>
+  <meta name="description" content="Informações sobre ingredientes comuns em bebidas energéticas.">
+  <meta name="author" content="Matheus Santana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body class="">
+  <header>
+    <a class="brand" href="index.html">
+      <img src="imagens/logo-recanto-energetico-redondo.webp" alt="Logo Recanto Energético" width="90" height="90">
+      <span>Recanto Energético</span>
+    </a>
+    <button id="menuButton" aria-label="Abrir menu de navegação"></button>
+    
+<nav>
+  <a href="index.html">Início</a>
+  <a href="composicao.html">Composição</a>
+  <a href="curiosidades.html">Curiosidades</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+  </header>
+  
+<main>
+  <section class="page-title">
+    <h1>Composição dos energéticos</h1>
+    <p>Conheça os ingredientes que costumam aparecer em bebidas energéticas e entenda o papel geral de cada um.</p>
+  </section>
+
+  <section class="ingredient-grid" id="ingredientesContainer"></section>
+
+  <section class="calculator">
+    <h2>Comparador de cafeína</h2>
+    <p>Digite a quantidade de cafeína informada no rótulo para receber uma orientação simples.</p>
+    <label for="cafeinaInput">Cafeína por lata ou porção em mg</label>
+    <input type="number" id="cafeinaInput" min="0" max="600" placeholder="Exemplo: 160">
+    <button id="avaliarCafeina" type="button">Avaliar</button>
+    <p id="resultadoCafeina"></p>
+  </section>
+</main>
+
+  
+<footer>
+  <p>&copy; <span id="anoatual"></span> Recanto Energético | Matheus Santana</p>
+  <p><a href="referencias.html">Referências</a></p>
+  <p id="ultimaModificacao"></p>
+</footer>
+
+</body>
+</html>

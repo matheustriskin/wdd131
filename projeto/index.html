@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início | Recanto Energético</title>
+  <meta name="description" content="Página inicial do site Recanto Energético sobre bebidas energéticas.">
+  <meta name="author" content="Matheus Santana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body class="">
+  <header>
+    <a class="brand" href="index.html">
+      <img src="imagens/logo-recanto-energetico-redondo.webp" alt="Logo Recanto Energético" width="90" height="90">
+      <span>Recanto Energético</span>
+    </a>
+    <button id="menuButton" aria-label="Abrir menu de navegação"></button>
+    
+<nav>
+  <a href="index.html">Início</a>
+  <a href="composicao.html">Composição</a>
+  <a href="curiosidades.html">Curiosidades</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+  </header>
+  
+<main>
+  <section class="hero">
+    <picture>
+      <source srcset="imagens/hero-grande.webp" media="(min-width: 720px)">
+      <img src="imagens/hero-pequeno.webp" alt="Banner do Recanto Energético com fundo escuro e detalhes neon" width="720" height="520">
+    </picture>
+    <div class="hero-text">
+      <h1>Energia com informação</h1>
+      <p>Um site para entender melhor a composição, as curiosidades e o consumo consciente de bebidas energéticas.</p>
+      <a class="button" href="composicao.html">Conhecer a composição</a>
+    </div>
+  </section>
+
+  <section class="intro">
+    <h2>Sobre o projeto</h2>
+    <p>O Recanto Energético foi criado para reunir explicações simples sobre ingredientes comuns em energéticos, diferenças entre versões tradicionais e zero açúcar, curiosidades de mercado e informações úteis para clientes interessados no tema.</p>
+    <p>O conteúdo apoia um pequeno empreendimento de bebidas energéticas e ajuda visitantes a fazer escolhas mais informadas.</p>
+  </section>
+
+  <section class="cards">
+    <article>
+      <img src="imagens/composicao.webp" alt="Card visual da seção Composição" loading="lazy" width="640" height="420">
+      <h2>Composição</h2>
+      <p>Veja ingredientes comuns, como cafeína, taurina, vitaminas do complexo B e açúcares.</p>
+      <a href="composicao.html">Ver composição</a>
+    </article>
+    <article>
+      <img src="imagens/curiosidades.webp" alt="Card visual da seção Curiosidades" loading="lazy" width="640" height="420">
+      <h2>Curiosidades</h2>
+      <p>Explore fatos interessantes sobre sabores, marcas, rótulos e hábitos de consumo.</p>
+      <a href="curiosidades.html">Ver curiosidades</a>
+    </article>
+    <article>
+      <img src="imagens/contato.webp" alt="Card visual da seção Contato" loading="lazy" width="640" height="420">
+      <h2>Contato</h2>
+      <p>Envie dúvidas, sugestões ou interesse em conhecer produtos do empreendimento.</p>
+      <a href="contato.html">Entrar em contato</a>
+    </article>
+  </section>
+
+  <section class="dynamic-panel">
+    <h2>Curiosidade rápida</h2>
+    <p id="curiosidadeRapida">Carregando curiosidade...</p>
+    <button id="novaCuriosidade" type="button">Mostrar outra curiosidade</button>
+  </section>
+</main>
+
+  
+<footer>
+  <p>&copy; <span id="anoatual"></span> Recanto Energético | Matheus Santana</p>
+  <p><a href="referencias.html">Referências</a></p>
+  <p id="ultimaModificacao"></p>
+</footer>
+
+</body>
+</html>

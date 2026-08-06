@@ -1,0 +1,336 @@
+:root {
+  --black: #111111;
+  --green: #39ff14;
+  --yellow: #ffd000;
+  --white: #ffffff;
+  --gray: #f4f6f8;
+  --text: #1f2937;
+  --muted: #52616f;
+  --card: #ffffff;
+  --border: #d7dee6;
+  --shadow: rgba(0, 0, 0, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background-color: var(--gray);
+  font-family: "Roboto", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  position: relative;
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.8rem 1rem;
+  color: var(--white);
+  background-color: var(--black);
+  border-bottom: 0.35rem solid var(--green);
+}
+
+.brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  color: var(--white);
+  text-decoration: none;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.brand img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+#menuButton {
+  position: absolute;
+  top: 1.25rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  color: var(--white);
+  background: none;
+  border: 1px solid var(--green);
+  border-radius: 0.35rem;
+  font-size: 1.7rem;
+}
+
+#menuButton::before {
+  content: "☰";
+}
+
+#menuButton.open::before {
+  content: "X";
+}
+
+nav {
+  display: none;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+nav.open {
+  display: flex;
+}
+
+nav a {
+  padding: 0.7rem;
+  color: var(--white);
+  text-align: center;
+  text-decoration: none;
+  border-radius: 0.35rem;
+  font-weight: 700;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--black);
+  background-color: var(--green);
+}
+
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: 0.9rem;
+  background-color: var(--black);
+  box-shadow: 0 4px 18px var(--shadow);
+}
+
+.hero picture,
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-text {
+  padding: 1.2rem;
+  color: var(--white);
+  background-color: var(--black);
+}
+
+.hero-text h1 {
+  margin: 0;
+  color: var(--yellow);
+  font-size: 2rem;
+}
+
+.button,
+button,
+input[type="submit"] {
+  display: inline-block;
+  padding: 0.8rem 1rem;
+  color: var(--black);
+  background-color: var(--green);
+  border: 0;
+  border-radius: 0.45rem;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+button:hover,
+input[type="submit"]:hover {
+  background-color: var(--yellow);
+}
+
+section,
+form {
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 14px var(--shadow);
+}
+
+.intro h2,
+.page-title h1 {
+  margin-top: 0;
+  border-left: 0.45rem solid var(--green);
+  padding-left: 0.75rem;
+}
+
+.cards,
+.ingredient-grid,
+.curiosity-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.cards article,
+.ingredient-card,
+.curiosity-card {
+  overflow: hidden;
+  padding: 1rem;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+}
+
+.cards article img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.55rem;
+}
+
+.cards a,
+footer a {
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+.cards article a {
+  color: #0f6b11;
+}
+
+.dynamic-panel {
+  border-left: 0.45rem solid var(--yellow);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-btn.active-filter {
+  background-color: var(--yellow);
+}
+
+.calculator label,
+form label {
+  display: block;
+  margin-top: 0.8rem;
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  font: inherit;
+}
+
+.radio-group {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.45rem 0.65rem;
+  align-items: center;
+}
+
+.radio-group input {
+  width: auto;
+}
+
+.radio-group label {
+  margin: 0;
+}
+
+fieldset {
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.55rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 800;
+}
+
+.confirmation {
+  border-left: 0.45rem solid var(--green);
+}
+
+footer {
+  margin-top: 1rem;
+  padding: 1rem;
+  color: var(--white);
+  text-align: center;
+  background-color: var(--black);
+}
+
+footer p {
+  margin: 0.35rem;
+}
+
+#ultimaModificacao {
+  color: var(--green);
+}
+
+@media only screen and (min-width: 720px) {
+  header {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+
+  .brand {
+    font-size: 1.55rem;
+  }
+
+  .brand img {
+    width: 86px;
+    height: 86px;
+  }
+
+  #menuButton {
+    display: none;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+
+  .hero {
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+  }
+
+  .hero-text {
+    height: 100%;
+    display: grid;
+    align-content: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.7rem;
+  }
+
+  .cards,
+  .ingredient-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .curiosity-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

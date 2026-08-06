@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Recanto Energético</title>
+  <meta name="description" content="Formulário de contato do Recanto Energético.">
+  <meta name="author" content="Matheus Santana">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/site.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body class="">
+  <header>
+    <a class="brand" href="index.html">
+      <img src="imagens/logo-recanto-energetico-redondo.webp" alt="Logo Recanto Energético" width="90" height="90">
+      <span>Recanto Energético</span>
+    </a>
+    <button id="menuButton" aria-label="Abrir menu de navegação"></button>
+    
+<nav>
+  <a href="index.html">Início</a>
+  <a href="composicao.html">Composição</a>
+  <a href="curiosidades.html">Curiosidades</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+  </header>
+  
+<main>
+  <section class="page-title">
+    <h1>Contato e interesse</h1>
+    <p>Use o formulário para enviar uma dúvida, sugestão ou interesse em conhecer melhor os produtos do empreendimento.</p>
+  </section>
+
+  <form id="contatoForm">
+    <fieldset>
+      <legend>Informações pessoais</legend>
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Preferência</legend>
+      <label for="interesse">Principal interesse</label>
+      <select id="interesse" name="interesse" required>
+        <option value="" selected disabled>Selecione uma opção...</option>
+        <option value="produtos">Conhecer produtos</option>
+        <option value="composicao">Entender composição</option>
+        <option value="curiosidades">Receber curiosidades</option>
+      </select>
+
+      <label>Tipo de energético preferido</label>
+      <div class="radio-group">
+        <input type="radio" id="tradicional" name="tipo" value="Tradicional" required>
+        <label for="tradicional">Tradicional</label>
+        <input type="radio" id="zero" name="tipo" value="Zero açúcar">
+        <label for="zero">Zero açúcar</label>
+        <input type="radio" id="semPreferencia" name="tipo" value="Sem preferência">
+        <label for="semPreferencia">Sem preferência</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Mensagem</legend>
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+    </fieldset>
+
+    <input type="submit" value="Enviar mensagem">
+  </form>
+
+  <section class="confirmation" id="confirmacaoContato" hidden></section>
+</main>
+
+  
+<footer>
+  <p>&copy; <span id="anoatual"></span> Recanto Energético | Matheus Santana</p>
+  <p><a href="referencias.html">Referências</a></p>
+  <p id="ultimaModificacao"></p>
+</footer>
+
+</body>
+</html>
